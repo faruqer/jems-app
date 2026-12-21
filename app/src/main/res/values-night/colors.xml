@@ -1,0 +1,6 @@
+<resources>
+    <color name="primary">#80D4D6</color>
+    <color name="on_primary">#003738</color>
+    <color name="primary_container">#004F51</color>
+    <color name="on_primary_container">#B5ECEC</color>
+</resources>

@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">የጠፋ ዕቃ ማመልከቻ</string>
+
+    <!-- Form -->
+    <string name="section_owner">የእርስዎ መረጃ</string>
+    <string name="section_item">የጠፋው ዕቃ</string>
+    <string name="section_photo">የዕቃው ፎቶ</string>
+    <string name="section_contact">መገናኛ እና ወሮታ</string>
+    <string name="label_name">ሙሉ ስም</string>
+    <string name="label_phone">ስልክ ቁጥር</string>
+    <string name="label_type">የዕቃው ዓይነት</string>
+    <string name="label_description">መግለጫ (ቀለም፣ ስሪት፣ ምልክት)</string>
+    <string name="label_place">የት ጠፋ?</string>
+    <string name="label_date">የጠፋበት ቀን</string>
+    <string name="label_contains">በውስጡ ያለው</string>
+    <string name="label_contact">የሚያገኙኝ በ</string>
+    <string name="label_reward">ወሮታ</string>
+    <string name="btn_places">ቦታዎች</string>
+    <string name="btn_pick_date">ቀን ይምረጡ</string>
+    <string name="btn_photo_old">ይምረጡ (በድሮው መንገድ)</string>
+    <string name="btn_photo_new">ይምረጡ (በአዲሱ መንገድ)</string>
+    <string name="photo_hint">ለተጨማሪ አማራጮች ፎቶውን ተጭነው ይያዙ።</string>
+    <string name="photo_description">የጠፋው ዕቃ ፎቶ</string>
+    <string name="check_money">ገንዘብ</string>
+    <string name="check_documents">ሰነዶች</string>
+    <string name="contact_call">ስልክ ጥሪ</string>
+    <string name="contact_sms">አጭር መልእክት</string>
+    <string name="switch_reward">ወሮታ እከፍላለሁ</string>
+    <string name="reward_amount">%1$d ብር</string>
+    <string name="btn_submit">አስገባ</string>
+    <string name="date_not_set">አልተመረጠም</string>
+
+    <string-array name="item_types">
+        <item>መታወቂያ</item>
+        <item>ስልክ</item>
+        <item>የኪስ ቦርሳ</item>
+        <item>ቦርሳ</item>
+        <item>ቁልፍ</item>
+        <item>ሌላ</item>
+    </string-array>
+
+    <!-- Messages -->
+    <string name="error_required">ይህ መሞላት አለበት</string>
+    <string name="error_date">እባክዎ የጠፋበትን ቀን ይምረጡ</string>
+    <string name="error_photo">ፎቶውን መክፈት አልተቻለም</string>
+    <string name="msg_no_photo">የሚወገድ ፎቶ የለም</string>
+    <string name="msg_saved">ማመልከቻው ተቀምጧል</string>
+
+    <!-- Summary and list -->
+    <string name="title_summary">የማመልከቻው ማጠቃለያ</string>
+    <string name="title_reports">የእኔ ማመልከቻዎች</string>
+    <string name="btn_edit">አስተካክል</string>
+    <string name="btn_save">አስቀምጥ</string>
+    <string name="nothing">ምንም</string>
+    <string name="no_reports">እስካሁን ምንም ማመልከቻ የለም</string>
+    <string name="selected_count">%1$d ተመርጠዋል</string>
+
+    <!-- Menus -->
+    <string name="menu_language">ቋንቋ</string>
+    <string name="menu_clear">ቅጹን አጽዳ</string>
+    <string name="menu_change_photo">ፎቶ ቀይር</string>
+    <string name="menu_remove_photo">ፎቶ አስወግድ</string>
+    <string name="menu_delete">ሰርዝ</string>
+    <string name="place_taxi">ታክሲ</string>
+    <string name="place_bus">አውቶቡስ ጣቢያ</string>
+    <string name="place_market">ገበያ</string>
+    <string name="place_campus">ዩኒቨርሲቲ ግቢ</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/taxi" android:title="@string/place_taxi" />
+    <item android:id="@+id/bus" android:title="@string/place_bus" />
+    <item android:id="@+id/market" android:title="@string/place_market" />
+    <item android:id="@+id/campus" android:title="@string/place_campus" />
+</menu>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/changePhoto" android:title="@string/menu_change_photo" />
+    <item android:id="@+id/removePhoto" android:title="@string/menu_remove_photo" />
+</menu>

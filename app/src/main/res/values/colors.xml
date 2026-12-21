@@ -1,0 +1,7 @@
+<resources>
+    <color name="primary">#00696B</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#B5ECEC</color>
+    <color name="on_primary_container">#002020</color>
+    <color name="launcher_background">#00696B</color>
+</resources>

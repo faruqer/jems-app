@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.LostItemReport" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <!-- The contextual action bar covers the toolbar instead of pushing it down -->
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+</resources>

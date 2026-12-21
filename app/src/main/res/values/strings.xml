@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Lost Item Report</string>
+
+    <!-- Form -->
+    <string name="section_owner">Your details</string>
+    <string name="section_item">Lost item</string>
+    <string name="section_photo">Photo of the item</string>
+    <string name="section_contact">Contact and reward</string>
+    <string name="label_name">Full name</string>
+    <string name="label_phone">Phone number</string>
+    <string name="label_type">Item type</string>
+    <string name="label_description">Description (colour, brand, marks)</string>
+    <string name="label_place">Where was it lost?</string>
+    <string name="label_date">Date lost</string>
+    <string name="label_contains">It contains</string>
+    <string name="label_contact">Contact me by</string>
+    <string name="label_reward">Reward</string>
+    <string name="btn_places">Places</string>
+    <string name="btn_pick_date">Pick date</string>
+    <string name="btn_photo_old">Pick (old way)</string>
+    <string name="btn_photo_new">Pick (new way)</string>
+    <string name="photo_hint">Long-press the photo for more options.</string>
+    <string name="photo_description">Photo of the lost item</string>
+    <string name="check_money">Money</string>
+    <string name="check_documents">Documents</string>
+    <string name="contact_call">Phone call</string>
+    <string name="contact_sms">SMS</string>
+    <string name="switch_reward">I offer a reward</string>
+    <string name="reward_amount">%1$d Birr</string>
+    <string name="btn_submit">Submit</string>
+    <string name="date_not_set">Not selected</string>
+
+    <string-array name="item_types">
+        <item>ID card</item>
+        <item>Phone</item>
+        <item>Wallet</item>
+        <item>Bag</item>
+        <item>Keys</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Messages -->
+    <string name="error_required">This field is required</string>
+    <string name="error_date">Please pick the date it was lost</string>
+    <string name="error_photo">The photo could not be opened</string>
+    <string name="msg_no_photo">There is no photo to remove</string>
+    <string name="msg_saved">Report saved</string>
+
+    <!-- Summary and list -->
+    <string name="title_summary">Report summary</string>
+    <string name="title_reports">My reports</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_save">Save report</string>
+    <string name="nothing">None</string>
+    <string name="no_reports">No reports yet</string>
+    <string name="selected_count">%1$d selected</string>
+
+    <!-- Menus -->
+    <string name="menu_language">Language</string>
+    <string name="menu_english" translatable="false">English</string>
+    <string name="menu_amharic" translatable="false">አማርኛ</string>
+    <string name="menu_clear">Clear form</string>
+    <string name="menu_change_photo">Change photo</string>
+    <string name="menu_remove_photo">Remove photo</string>
+    <string name="menu_delete">Delete</string>
+    <string name="place_taxi">Taxi</string>
+    <string name="place_bus">Bus station</string>
+    <string name="place_market">Market</string>
+    <string name="place_campus">University campus</string>
+</resources>
